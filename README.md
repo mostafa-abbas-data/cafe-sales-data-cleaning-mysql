@@ -71,7 +71,20 @@ The cleaned table keeps all 9,006 rows. Rows are never deleted for missing value
 
 ## Key Findings
 
-<!-- Add your findings here, one or two lines per question, using numbers from your query results -->
+**Revenue overview (Question 1)**
+- The 9,006 transactions add up to 80,478.50 in revenue, an average of 8.94 per transaction.
+
+**Products (Questions 2 and 3)**
+- Salad earns the most revenue: 17,270, or 21.5% of the total. Sandwich (12,296, 15.3%) and Smoothie (12,132, 15.1%) come next.
+- Coffee sells the most units (3,523) but brings in only 8.8% of revenue, since it costs just 2.00 a unit. The top three by units (Coffee, Salad, Tea) are not the top three by revenue (Salad, Sandwich, Smoothie), so units alone do not show which product matters.
+
+**Payment method and location (Question 4)**
+- The three known payment methods are almost equal: Digital Wallet 18,530, Cash 18,486, and Credit Card 18,441. In-store (24,598) leads Takeaway (23,868) by about 3%.
+- Rows with an unknown payment method (25,021.50) or an unknown location (32,012.50) are the largest single group, so these splits only cover the rows that have a value.
+
+**Sales over time (Questions 5 and 6)**
+- Revenue is flat month to month in 2023, between 6,055 and 6,678, and the cumulative revenue reaches 80,478.50 by December.
+- Monday is the strongest weekday (11,179 from 1,266 transactions) and Wednesday the weakest (10,527.50), a gap of only about 6%, so no single day stands out.
 
 ## How to Run
 
